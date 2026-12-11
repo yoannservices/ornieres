@@ -181,3 +181,12 @@ html #game-loader .gl-stage, html #game-loader .gl-percent { font: 400 16px var(
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* ---------- 2026-12-11 : sombre, calme, élégant ---------- */
+.book{--ivory:#17191b;--ivory-2:#1c1f21;--ivory-3:#2b2f31;--ink:#e6e1d4;--ink-2:#9f9b90;--annot:#c79278;--rule:rgba(230,225,212,.14);color:var(--ink);border-radius:14px;overflow:hidden}
+.book .opt:hover,.book .opt.sel{background:#24282a}.book .btn{border-color:var(--rule);border-radius:8px}.book .btn:hover{background:rgba(230,225,212,.07)}
+.book .btn.primary{background:var(--ink);color:var(--ivory)}.book .btn.primary:hover{background:#fff}
+.book .ok,.book .delta.good{color:#9cc3a6}.book .tabs{border-color:var(--rule)}
+.toast{background:#17191b;color:#e6e1d4;border-color:transparent;border-radius:8px}
+html.ui-mini .ui-bar{background:#17191b;border-color:#2b2f31;color:#e6e1d4}
+.book .btn.primary::after,.book .btn.primary svg{filter:invert(1)}

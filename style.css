@@ -190,3 +190,9 @@ html #game-loader .gl-stage, html #game-loader .gl-percent { font: 400 16px var(
 .toast{background:#17191b;color:#e6e1d4;border-color:transparent;border-radius:8px}
 html.ui-mini .ui-bar{background:#17191b;border-color:#2b2f31;color:#e6e1d4}
 .book .btn.primary::after,.book .btn.primary svg{filter:invert(1)}
+
+/* ---------- 2026-12-11 : affichage en jeu allégé ---------- */
+#h-dmg{transform:scale(.78);transform-origin:left bottom;opacity:.85}
+#hud .hud-tr{transform:scale(.78);transform-origin:right top;opacity:.85}
+#hud .hud-tl.panel{transform:scale(.78);transform-origin:center top;opacity:.85}
+#hud .hud-tr.panel *:not(:first-child){display:none}
